@@ -1,6 +1,6 @@
 import InputForm from '@/app/components/InputForm'
 
-export const metadata = { title: 'Input Laporan — Tilawah Tracker' }
+export const metadata = { title: 'Input Laporan — REKAP GMQ' }
 
 export default function InputPage() {
   return (

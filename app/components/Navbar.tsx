@@ -22,7 +22,7 @@ export default function Navbar() {
             <div className="w-8 h-8 rounded-lg bg-emerald-500/20 border border-emerald-500/30 flex items-center justify-center group-hover:bg-emerald-500/30 transition-colors">
               <BookText className="w-4 h-4 text-emerald-400" />
             </div>
-            <span className="text-white font-semibold text-sm">Tilawah Tracker</span>
+            <span className="text-white font-semibold text-sm">REKAP GMQ</span>
           </Link>
 
           {/* Nav links */}
@@ -33,11 +33,10 @@ export default function Navbar() {
                 <Link
                   key={href}
                   href={href}
-                  className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-150 ${
-                    active
+                  className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-150 ${active
                       ? 'bg-emerald-500/15 text-emerald-300 border border-emerald-500/25'
                       : 'text-slate-400 hover:text-slate-200 hover:bg-white/5'
-                  }`}
+                    }`}
                 >
                   <Icon className="w-4 h-4" />
                   <span className="hidden sm:inline">{label}</span>

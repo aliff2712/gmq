@@ -21,7 +21,7 @@ export default function LoginPage() {
             <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emerald-500/20 border border-emerald-500/30 mb-4">
               <span className="text-3xl">📖</span>
             </div>
-            <h1 className="text-2xl font-bold text-white tracking-tight">Tilawah Tracker</h1>
+            <h1 className="text-2xl font-bold text-white tracking-tight">REKAP GMQ</h1>
             <p className="text-emerald-300/70 text-sm mt-1">Masuk untuk melanjutkan</p>
           </div>
 
@@ -37,7 +37,7 @@ export default function LoginPage() {
                 type="email"
                 autoComplete="email"
                 required
-                placeholder="guru@madrasah.id"
+                placeholder="admin@gmq.com"
                 className="w-full px-4 py-2.5 rounded-xl bg-white/8 border border-white/15 text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all duration-200"
               />
             </div>
