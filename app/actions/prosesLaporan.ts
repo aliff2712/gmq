@@ -26,10 +26,10 @@ export async function prosesLaporan(
 
   const waText = (formData.get('waText') as string)?.trim()
   const tanggal = formData.get('tanggal') as string
-  const kelas = formData.get('kelas') as 'X' | 'XI' | 'SEMUA'
+  const kelas = formData.get('kelas') as 'X' | 'XI'
 
-  if (!waText || !tanggal) {
-    return { success: false, matched: [], unmatched: [], totalParsed: 0, error: 'Teks dan tanggal wajib diisi.' }
+  if (!waText || !tanggal || !kelas) {
+    return { success: false, matched: [], unmatched: [], totalParsed: 0, error: 'Teks, tanggal, dan kelas wajib diisi.' }
   }
 
   // Fetch all students
@@ -42,7 +42,7 @@ export async function prosesLaporan(
   }
 
   // Parse WA text for each relevant kelas
-  const kelasTargets: Array<'X' | 'XI'> = kelas === 'SEMUA' ? ['X', 'XI'] : [kelas]
+  const kelasTargets: Array<'X' | 'XI'> = [kelas]
   const allParsedNames: Array<{ name: string; kelas: 'X' | 'XI' }> = []
 
   for (const k of kelasTargets) {

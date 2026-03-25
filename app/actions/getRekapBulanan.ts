@@ -49,12 +49,14 @@ export async function getRekapBulanan(
     return { students: [], dates: [], error: 'Gagal mengambil laporan.' }
   }
 
-  // Collect unique dates that have at least one report
-  const dateSet = new Set<string>()
-  for (const r of reports ?? []) {
-    dateSet.add(r.tanggal)
+  // Generate all dates for the month
+  const dates: string[] = []
+  const lastDay = new Date(year, month, 0).getDate()
+  for (let i = 1; i <= lastDay; i++) {
+    const d = String(i).padStart(2, '0')
+    const m = String(month).padStart(2, '0')
+    dates.push(`${year}-${m}-${d}`)
   }
-  const dates = Array.from(dateSet).sort()
 
   // Build a report map per student
   const reportMap: Record<number, Record<string, number>> = {}

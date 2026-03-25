@@ -45,10 +45,11 @@ export default function InputForm() {
                 <select
                   id="kelas"
                   name="kelas"
-                  defaultValue="SEMUA"
+                  defaultValue=""
+                  required
                   className="w-full px-3 py-2.5 rounded-xl bg-white/5 border border-white/12 text-white focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all duration-200"
                 >
-                  <option value="SEMUA" className="bg-slate-800">Semua Kelas</option>
+                  <option value="" disabled className="bg-slate-800">Pilih Kelas</option>
                   <option value="X" className="bg-slate-800">Kelas X</option>
                   <option value="XI" className="bg-slate-800">Kelas XI</option>
                 </select>
